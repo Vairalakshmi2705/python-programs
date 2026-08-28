@@ -1,0 +1,9 @@
+a="python"
+print(a*3)
+a=4
+b=5
+c=6 
+print(a,b,c,sep="-")
+print("python\n"*3)
+print("python\t"*3)
+print("Name:vairalakshmi\nage:18")

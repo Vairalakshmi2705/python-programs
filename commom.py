@@ -1,0 +1,4 @@
+s1="hello"
+s2="world"
+print(set(s1)&set(s2))
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             

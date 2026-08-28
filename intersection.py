@@ -1,0 +1,4 @@
+s1={1,2,3,4}
+s2={4,5,6,7}
+s1.intersection_update(s2)
+print(s1)

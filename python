@@ -1,0 +1,5 @@
+for i in range(1,6):
+    print("python")
+for i in ("python"):
+    print(i,end"=")    
+    

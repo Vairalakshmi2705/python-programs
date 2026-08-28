@@ -1,0 +1,6 @@
+a=(76)
+b=(79)
+print(a<b)
+print(a>b)
+print(a<=b)
+print(a>=b)

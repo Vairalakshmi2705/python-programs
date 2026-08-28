@@ -1,0 +1,6 @@
+name=input("Enter name:")
+age=int(input("Enter age:"))
+dep=input("Enter dep:")
+print("Name",name)
+print("Age is",age)
+print("Department is",dep)
